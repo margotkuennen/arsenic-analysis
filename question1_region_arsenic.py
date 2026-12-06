@@ -143,7 +143,7 @@ arsenic_join[arsenic_join["REGION"] == "Rural"].plot(
     color="orange",
     markersize=5,
     alpha=0.6,
-    label="Urban Samples"
+    label="Rural Samples"
 )
 
 # Title, labels, & legend for map
