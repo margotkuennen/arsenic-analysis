@@ -3,7 +3,7 @@
 # Group 22
 
 # 1. How do arsenic concentrations in groundwater differ in urban and rural regions, 
-# and how do these patterns relate to population density?
+# and how do these patterns relate to population data?
 
 
 # Import necessary libraries 
@@ -55,7 +55,8 @@ census_data = census_data.set_crs("EPSG:4269")
 ### Step 2 - Sort each arsenic sample based on geographic location
 
 # Perform a spatial join 
-# Determine which arsenic samples are categorized as urban areas based on census data
+# Determine which arsenic samples are categorized as 
+# urban areas based on census data
 arsenic_join = gpd.sjoin(
     arsenic_points,
     census_data,
@@ -72,7 +73,8 @@ arsenic_join["REGION"] = arsenic_join["NAME"].notna().map({
 
 ### Step 3 - Calculate metrics of sorted data samples
 
-# Calculate statistics to compare arsenic concentrations in urban and rural areas
+# Calculate statistics to compare arsenic concentrations in urban
+#  and rural areas
 regional_stats = arsenic_join.groupby("REGION")["AS_CONC"].agg(
     ["count", "mean", "median", "std"]
 )

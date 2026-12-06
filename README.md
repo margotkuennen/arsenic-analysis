@@ -10,7 +10,7 @@ Analysis of the “Map of Arsenic concentrations in groundwater of the United St
 The “Map of Arsenic concentrations in groundwater of the United States,” found on Data.gov catalog, provides groundwater arsenic concentration samples from several wells and springs in 49 U.S. states. The digital excel version of this dataset includes arsenic concentration, state and county identification, latitude and longitude, date, well depth, and other relevant data. This information was collected by the United States Geological Survey (USGS) and will allow us to observe regional patterns and variations. We will also compare concentrations to the Environmental Protection Agency’s (EPA) drinking water standard of 10 micrograms per liter. From this, we can form conclusions and determine which locations warrant further investigation. 
 
     Research Questions:
-    1. How do arsenic concentrations in groundwater differ in urban and rural regions, and how do these patterns relate to population density?
+    1. How do arsenic concentrations in groundwater differ in urban and rural regions, and how do these patterns relate to population data?
         Expected Answer: numerical comparison of mean arsenic concentrations in rural versus urban areas, with a geographic distribution map for reference.  
 
         Potential Benefits: Observing differences in arsenic concentrations in both urban and rural areas will allow us to identify regions that require further testing. Analyzing the data will also help us recognize relationships between population density and higher arsenic concentrations. This will allow us to determine which communities have groundwater that is more vulnerable to contamination.  
