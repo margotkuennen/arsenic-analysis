@@ -88,7 +88,7 @@ It is important to consider several limitations within this analysis. The U.S. C
 
 
 
-### Question 2: How do arsenic concentrations in groundwater in different states compare to the EPA's drinking water Standard
+### Question 2: How do arsenic concentrations in groundwater in different states compare to the EPA's drinking water Standard?
 We used python to analyze the USGS dataset. Using Pandas, we compared the concentrations in each state to the EPA drinking water standard of 10 micrograms per liter. Wecalculated the number of samples, the number and percent that exceeds the limit, and the abverage arsenic concentration per state.
  ### Overall Results
 
@@ -117,7 +117,7 @@ We used python to analyze the USGS dataset. Using Pandas, we compared the concen
  ### Data Limitations
  The dataset has measurements that were below the laboratory detection limit. Saples with arsenic concentrations above the EPA standard had a "-" measurement remark.These results are understood as preliminary until the remarks are fully understood.
 
-### Question 3:
+### Question 3: Is there a geographic connection between well-depth and arsenic concentrations?
 A linear regression was performed,followed by a scatterplot. Data was separated into East and West regions to further compare the regression results for each one.
  ### Overall Results
 
@@ -168,7 +168,7 @@ Based on the results from Question 1, it can be concluded that there is a signif
 ### Question 2: 
 Our Python analysis shows that arsenic concentrations vary throughout each state, Nevada had the largest percent of samples that exceeded the EPA's drinking water standard at 48.71%, Arizona had 29.31%, and North Dakota had 29.07%. These results could relate to the geological mineral deposits and history of volcanic activity in Nevada. The P-value was nearly 0, suggesting that there is a statistical association between state and exceedance of the EPA standard. 
 
-### Question 3
+### Question 3:
 This question was used to gather data such as, total groundwater samples which came to be 20043 with 15865 of those samples having complete well depth and concentration data. Samples reported below the detection limit were 6031 and 9834 for above or at the limit. Our findings indicate that groundwater exceedance percentages vary accross states, with many states being above or at the detection limit. It is interesting to observe the concentrations in comparison to their well-depth, although the results were difficult to form definite conclusions from. 
 
 ## Actions that need to be completed:
