@@ -75,7 +75,7 @@ With the data samples sorted, we calculated metrics including mean, standard dev
 
 ### Urban and Rural Groundwater Sample Locations
 
-![Figure 1. Map showing the locations of urban and rural groundwater arsenic samples.](arsenic_region_map.png)
+![Figure 1. Map showing the locations of urban and rural groundwater arsenic samples.](graphical_results/arsenic_region_map.png)
 
 **Figure 1.** Map showing the locations of urban and rural groundwater arsenic samples. Urban samples are shown in blue, and rural samples are shown in orange.
 
@@ -100,7 +100,7 @@ We used python to analyze the USGS dataset. Using Pandas, we compared the concen
  Nevada had the highest percentage of samples above the limit at **41.71%**, followed by Arizona at **29.31%**, and North Dakota at **29.07%**.This shows that arsenic concentrations vary between states in the dataset.
 
  **Figure 2: Percentage of Groundwater Samples above the EPA Drinking water Standard by State**
-![Arsenic Concentrations by State](arsenic_state_graph.png)
+![Arsenic Concentrations by State](graphical_results/arsenic_state_graph.png)
 
  ### Chi-Square Test
  A chi-square test was performed to determine whether there was an association between state and EPA exceedance status.
@@ -121,7 +121,7 @@ We used python to analyze the USGS dataset. Using Pandas, we compared the concen
 A linear regression was performed,followed by a scatterplot. Data was separated into East and West regions to further compare the regression results for each one.
  ### Overall Results
 
-![Figure 3. Linear regression scatterplot of well depth versus arsenic concentration.](arsenic_well_depth_scatter.png)
+![Figure 3. Linear regression scatterplot of well depth versus arsenic concentration.](graphical_results/arsenic_well_depth_scatter.png)
 **Figure 3:** Linear regression scatterplot of well depth versus arsenic concentration.
 
  Full Dataset Linear Regression:
